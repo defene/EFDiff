@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+
+# Data & datasets (too large for git)
+data/
+*.tif
+*.hdf
+*.h5
+*.nc
+*.npy
+*.npz
+*.csv
+
+# Experiment outputs & checkpoints
+experiments/
+tb_logger
+results
+logs
+checkpoint
+*.pth
+*.pt
+*.ckpt
+
+# Wandb
+wandb/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Figures & images
+fig/
+figs/
+figures/
+*.png
+!assets/*.png
+!assets/*.jpg
+!assets/*.pdf
+
+# Misc
+*.log
+*.tmp
+*.bak

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "EFDiff: Earth Foundation Model-guided Diffusion for LST Super-Resolution"
+message: "If you use this software, please cite the paper below."
+type: software
+authors:
+  - family-names: "<your-last-name>"
+    given-names: "<your-first-name>"
+repository-code: "https://github.com/<your-org>/EFDiff"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "When Earth Foundation Models Meet Diffusion: An Application to Land Surface Temperature Super-Resolution"
+  authors:
+    - family-names: "<your-last-name>"
+      given-names: "<your-first-name>"
+  conference:
+    name: "SIAM International Conference on Data Mining (SDM)"
+  year: 2026
+keywords:
+  - land-surface-temperature
+  - super-resolution
+  - diffusion-models
+  - earth-observation
+  - foundation-models
+  - prithvi-eo
