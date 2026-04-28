@@ -239,11 +239,10 @@ metrics under the specified `-o` directory.
 ## Citation
 
 ```bibtex
-@inproceedings{efdiff2026,
-  title     = {When Earth Foundation Models Meet Diffusion: An Application to
-               Land Surface Temperature Super-Resolution},
-  author    = {Anonymous},
-  booktitle = {Proceedings of the SIAM International Conference on Data Mining (SDM)},
-  year      = {2026}
+@article{chen2026earth,
+  title={When Earth Foundation Models Meet Diffusion: An Application to Land Surface Temperature Super-Resolution},
+  author={Chen, Yiheng and Ma, Zihui and Jiang, Peishi and Dai, Yilong and Hu, Qikai and Ye, Xinyue and Li, Lingyao and Sousa, Rita and Yu, Runlong},
+  journal={arXiv preprint arXiv:2604.16841},
+  year={2026}
 }
 ```
